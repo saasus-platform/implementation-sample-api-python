@@ -4,6 +4,10 @@ This is a SaaS implementation sample using the SaaSus SDK
 
 See the documentation [API implementation using SaaS Platform](https://docs.saasus.io/ja/docs/implementation-guide/implementing-authentication-using-saasus-platform-apiserver)
 
+## Requirements
+
+- Python 3.11
+
 ## Run Python API
 
 ```
@@ -25,7 +29,8 @@ export SAASUS_SECRET_KEY="xxxxxxxxxx"
 ```
 
 ```
-python -m venv venv
+# Create a virtual environment using Python 3.11
+python3.11 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 pip install --upgrade 'saasus_sdk_python>=1.13.18,<2'
